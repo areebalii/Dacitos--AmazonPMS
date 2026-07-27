@@ -1,0 +1,17 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Layout } from "./layout/Layout";
+import { Home } from "./pages/Home";
+import { Demo } from "./pages/Demo";
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="demo" element={<Demo />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
+}
