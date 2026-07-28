@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Calculator, ArrowUpRight, DollarSign, Building, TrendingUp } from "lucide-react";
+import { NavLink } from "react-router-dom";
 
 export function RoiCalculator() {
   const [rooms, setRooms] = useState(35);
@@ -125,12 +126,12 @@ export function RoiCalculator() {
               </div>
             </div>
 
-            <a
-              href="/demo"
+            <NavLink
+              to="/demo"
               className="mt-6 w-full py-3 rounded-xl font-semibold text-xs text-white bg-indigo-600 hover:bg-indigo-500 transition-colors flex items-center justify-center gap-1.5 shadow-lg shadow-indigo-500/20"
             >
               Claim Your Yield Boost <ArrowUpRight className="w-4 h-4" />
-            </a>
+            </NavLink>
           </div>
         </div>
       </div>

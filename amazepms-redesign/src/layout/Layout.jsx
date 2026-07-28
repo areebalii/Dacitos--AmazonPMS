@@ -1,6 +1,8 @@
 import { Outlet } from "react-router-dom";
 import { useLenis } from "../hooks/useLenis";
 import { Navbar } from "../components/Navbar";
+import { Footer } from "../components/Footer";
+
 
 export function Layout() {
   // Initialize Lenis smooth scroll globally across all routes
@@ -15,9 +17,7 @@ export function Layout() {
         <Outlet />
       </main>
 
-      <footer className="py-10 border-t border-zinc-800/80 text-center text-xs text-zinc-500">
-        © {new Date().getFullYear()} AmazePMS Redesign — Built with React & React Router
-      </footer>
+      <Footer />
     </div>
   );
 }
