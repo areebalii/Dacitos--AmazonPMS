@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { ScrollToTop } from "./components/ScrollToTop";
 import { Layout } from "./layout/Layout";
-import { AnimatePresence, motion } from "framer-motion";
 import { Home } from "./pages/Home";
 import { AboutUs } from "./pages/AboutUs";
 import { ServicesPage } from "./pages/ServicesPage";
@@ -15,6 +15,7 @@ import { Demo } from "./pages/Demo";
 export function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
