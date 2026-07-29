@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#18181b"/>
+    </linearGradient>
+
+    <!-- Shield / Accent Gradient -->
+    <linearGradient id="indigoGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Squircle Base -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGlow)"/>
+  <rect width="504" height="504" x="4" y="4" rx="124" stroke="#27272a" stroke-width="8" fill="none"/>
+
+  <!-- Shield Outer Border -->
+  <path 
+    d="M256 80 C 336 80, 400 100, 400 100 V 240 C 400 340, 316 412, 256 440 C 196 412, 112 340, 112 240 V 100 C 112 100, 176 80, 256 80 Z" 
+    stroke="url(#indigoGlow)" 
+    stroke-width="24" 
+    stroke-linecap="round" 
+    stroke-linejoin="round"
+    fill="#09090b"
+  />
+
+  <!-- Letter 'A' Stylized Core -->
+  <path 
+    d="M256 160 L320 320 H280 L256 260 L232 320 H192 L256 160 Z" 
+    fill="url(#indigoGlow)" 
+  />
+  <circle cx="256" cy="225" r="14" fill="#a5b4fc" />
+</svg>
