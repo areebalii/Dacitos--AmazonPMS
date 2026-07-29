@@ -93,7 +93,7 @@ Ensure you have the following installed on your machine:
 
 1. **Clone the Repository**
 ```bash
-git clone [https://github.com/your-username/amazepms-redesign.git](https://github.com/your-username/amazepms-redesign.git)
+git clone [[[https://github.com/your-username/amazepms-redesign.git](https://github.com/your-username/amazepms-redesign.git)](https://github.com/areebalii/Dacitos--AmazonPMS.git)](https://github.com/areebalii/Dacitos--AmazonPMS.git)
 cd amazepms-redesign
 
 ```
